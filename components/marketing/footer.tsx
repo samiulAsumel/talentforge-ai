@@ -53,7 +53,7 @@ export function Footer() {
 
         <div className="border-t border-border pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm text-text-muted">
-            © 2025 TalentForge AI. All rights reserved.
+            © 2025 TalentForge AI. All rights reserved. Designed &amp; developed by samiulAsumel · Built with Claude Code.
           </p>
           <div className="flex items-center gap-2 text-xs text-text-muted">
             <div className="w-2 h-2 rounded-full bg-[#00E564] animate-pulse" />
